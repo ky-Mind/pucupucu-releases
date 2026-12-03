@@ -22,23 +22,11 @@ Repo ini hanya berisi **file rilis (APK)** dan catatan tiap versi; kode sumberny
 
 ## Sekilas
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/img/demo.gif" width="240" alt="Demo berpindah tab di pucupucu"><br><sub>Pindah tab</sub></td>
-    <td align="center"><img src="docs/img/kita.png" width="240" alt="Halaman Kita"><br><sub>Kita</sub></td>
-    <td align="center"><img src="docs/img/pesan.png" width="240" alt="Obrolan berdua"><br><sub>Pesan</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/img/surat.png" width="240" alt="Surat yang bisa dikunci"><br><sub>Surat</sub></td>
-    <td align="center"><img src="docs/img/kenangan.png" width="240" alt="Linimasa kenangan"><br><sub>Kenangan</sub></td>
-    <td align="center"><img src="docs/img/main.png" width="240" alt="Daftar game berdua"><br><sub>Main</sub></td>
-  </tr>
-</table>
-
-<p align="center"><img src="docs/img/nanti.png" width="240" alt="Daftar rencana berdua"><br><sub>Nanti</sub></p>
+<p align="center">
+  <img src="docs/img/demo.gif" width="260" alt="Demo: berpindah tab di pucupucu">
+</p>
 
 <sub>Nama dan isi di tangkapan layar hanya contoh.</sub>
-
 ## Fitur utama
 
 - **Kita**: foto sampul, hitungan hari bersama, pertanyaan harian berdua, "lagi apa" + colekan, dan peliharaan **Pucu** yang dirawat berdua (koin dari game bisa ditukar aksesori di Toko Pucu)
