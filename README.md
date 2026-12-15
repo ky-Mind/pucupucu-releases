@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/HTML%2FCSS%2FJS-WebView-E34F26?logo=html5&logoColor=white" alt="HTML/CSS/JS di WebView">
   <img src="https://img.shields.io/badge/Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white" alt="Cloudflare Workers">
   <img src="https://img.shields.io/badge/OpenStreetMap-7EBC6F?logo=openstreetmap&logoColor=white" alt="OpenStreetMap">
+  <img src="https://img.shields.io/badge/lisensi-MIT-5c8a45" alt="MIT">
 </p>
 
 **pucupucu** (*Aku & Kamu*) adalah aplikasi Android kecil bergaya piksel untuk pasangan: menyimpan kenangan, surat, tanggal penting, kabar, dan main bareng, semuanya **tersinkron berdua**. Aplikasinya tetap jalan tanpa internet; begitu kalian satu ruang, isinya ikut ke HP pasangan dan tersimpan di server, jadi masuk lagi dengan Google di HP baru dan semuanya kembali.
@@ -66,3 +67,7 @@ Data kalian untuk berdua saja. Kode sumber aplikasi privat; repo ini hanya memua
 ---
 
 <p align="center"><sub>Dibuat dengan 💚 untuk berdua oleh <a href="https://github.com/ky-Mind">ky-Mind</a> · <a href="https://kymind.web.id">kymind.web.id</a></sub></p>
+
+## Lisensi
+
+Dirilis di bawah lisensi [MIT](LICENSE) © 2026 ky-Mind. Bebas dipakai, diubah, dan disebarkan selama tetap menyertakan pemberitahuan hak cipta ini.
